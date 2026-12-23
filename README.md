@@ -8,7 +8,6 @@ O projeto fez parte de uma **iniciação científica realizada em 2018**, na lin
 
 ## 📂 Estrutura do Projeto
 
-- `BDs/` – Banco de dados (SQL) dos conjuntos expositivos.
 - `Pos-Tainacan/` – Estrutura em WordPress com o plugin *Tainacan*, contendo as imagens após processamento gráfico (edições realizadas no Photoshop).
 
 ## 🔧 Tecnologias Utilizadas
@@ -26,7 +25,7 @@ Para montar um acervo parecido do zero (caminho recomendado, em vez de ressuscit
 3. Crie suas coleções no Tainacan e importe os itens pela funcionalidade de importação do plugin.
 4. Configuração do banco: copie `Pos-Tainacan/wp-config-sample.php` para `wp-config.php` **na sua instalação** e preencha com os dados do seu banco (nome, usuário, senha e as chaves/salts geradas em https://api.wordpress.org/secret-key/1.1/salt/). Veja também `Pos-Tainacan/wp-config.example.php` neste repositório. O `wp-config.php` com segredos reais nunca deve ser commitado — ele está no `.gitignore`.
 
-Se a ideia for só consultar o acervo histórico, os dados estão em `BDs/tainacan_pos.sql` e as imagens dentro de `Pos-Tainacan/wp-content/`.
+O dump SQL original e o `wp-config.php` foram removidos do repositório em dezembro de 2026 por conterem credenciais e dados de usuários do WordPress; um dump limpo não foi incluído porque sanitizar um banco WordPress completo (usuários, metadados e opções serializadas) com segurança não é confiável. As imagens do acervo continuam em `Pos-Tainacan/wp-content/`. Para recriar o acervo, siga os passos acima com WordPress atual + Tainacan e reimporte os itens a partir das imagens.
 
 ## 📜 Licença
 
