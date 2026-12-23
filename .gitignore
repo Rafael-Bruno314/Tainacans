@@ -1,0 +1,14 @@
+# Configuração do WordPress com segredos reais (use wp-config-sample.php
+# ou wp-config.example.php como modelo)
+Pos-Tainacan/wp-config.php
+# Dumps e backups locais de banco
+*.sql.bak
+backup*.sql
+*.rar
+*.zip
+# Uploads e cache gerados em tempo de execução
+Pos-Tainacan/wp-content/cache/
+Pos-Tainacan/wp-content/upgrade/
+.DS_Store
+Thumbs.db
+.vscode/
